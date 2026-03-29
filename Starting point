@@ -1,0 +1,20 @@
+const canvas = document.getElementById('myCanvas');
+const ctx = canvas.getContext('2d');
+
+/**
+ * Draw a square on the canvas
+ * @param {number} x - X position
+ * @param {number} y - Y position
+ * @param {number} size - Width & height of the square
+ * @param {string} color - Fill color
+ */
+function drawSquare(x, y, size, color) {
+    ctx.fillStyle = color;
+    ctx.fillRect(x, y, size, size);
+}
+
+// Example: draw a blue square
+drawSquare(50, 50, 100, 'blue');
+
+// Example: draw a red square
+drawSquare(200, 50, 80, 'red');
